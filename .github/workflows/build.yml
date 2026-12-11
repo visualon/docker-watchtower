@@ -129,7 +129,7 @@ jobs:
         shell: bash
 
       - name: docker-config
-        uses: containerbase/internal-tools@5f699aabde4d0b9a387bc2b3ef834f079643e59b # v5.5.8
+        uses: containerbase/internal-tools@3f63696c9e75a9501e356821ae2011330fa04f5b # v5.5.9
         with:
           command: docker-config
 
@@ -162,7 +162,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: docker-config
-        uses: containerbase/internal-tools@5f699aabde4d0b9a387bc2b3ef834f079643e59b # v5.5.8
+        uses: containerbase/internal-tools@3f63696c9e75a9501e356821ae2011330fa04f5b # v5.5.9
         with:
           command: docker-config
 
